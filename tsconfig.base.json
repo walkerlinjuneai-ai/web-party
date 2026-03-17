@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "declaration": true,
+    "declarationMap": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmitOnError": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@party-pool/shared": ["packages/shared/src/index.ts"],
+      "@party-pool/game-core": ["packages/game-core/src/index.ts"],
+      "@party-pool/demo-runtime": ["packages/demo-runtime/src/index.ts"]
+    }
+  }
+}
